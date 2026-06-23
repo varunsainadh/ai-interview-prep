@@ -1,0 +1,47 @@
+/* ─── GLOBAL RESET + VARIABLES ──────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0f0f1a;
+  --bg2: #1a1a2e;
+  --card: #16213e;
+  --border: #2a2a4a;
+  --accent: #7c3aed;
+  --accent2: #a855f7;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --success: #10b981;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --radius: 12px;
+  --font: 'Segoe UI', system-ui, sans-serif;
+}
+
+body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.6; }
+main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+a { color: var(--accent2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.center { display: flex; justify-content: center; align-items: center; min-height: 60vh; font-size: 1.2rem; color: var(--muted); }
+.loading { color: var(--muted); text-align: center; padding: 4rem; }
+input, select, textarea {
+  width: 100%; padding: 0.75rem 1rem; background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 8px; color: var(--text); font-size: 1rem; font-family: var(--font);
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 8px;
+  font-size: 1rem; cursor: pointer; font-weight: 600; transition: opacity 0.2s;
+}
+.btn-primary:hover { opacity: 0.9; }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-secondary {
+  background: var(--card); color: var(--text); border: 1px solid var(--border);
+  padding: 0.75rem 1.5rem; border-radius: 8px; font-size: 1rem; cursor: pointer;
+}
+.btn-secondary:hover { border-color: var(--accent); }
+.form-group { margin-bottom: 1.25rem; }
+.form-group label { display: block; margin-bottom: 0.4rem; font-weight: 500; color: var(--muted); }
+.error-msg { background: rgba(239,68,68,0.1); border: 1px solid var(--danger); color: var(--danger); padding: 0.75rem; border-radius: 8px; margin-bottom: 1rem; }
+.btn-row { display: flex; gap: 1rem; justify-content: flex-end; margin-top: 1.5rem; }

@@ -1,0 +1,29 @@
+.history-container { padding: 1rem 0; }
+.history-container h2 { font-size: 1.8rem; margin-bottom: 1.5rem; }
+.session-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.session-row {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center;
+  cursor: pointer; transition: border-color 0.2s;
+}
+.session-row:hover { border-color: var(--accent); }
+.session-info { display: flex; gap: 1rem; align-items: center; }
+.session-role, .session-date { color: var(--muted); font-size: 0.9rem; }
+.session-score { font-weight: 700; font-size: 1.1rem; padding: 0.3rem 0.8rem; border-radius: 6px; }
+.session-score.good { background: rgba(16,185,129,0.15); color: var(--success); }
+.session-score.ok   { background: rgba(245,158,11,0.15); color: var(--warn); }
+.session-score.low  { background: rgba(239,68,68,0.15); color: var(--danger); }
+.empty-state { text-align: center; padding: 4rem; color: var(--muted); }
+.empty-state p { margin-bottom: 1.5rem; }
+.session-avg { margin-bottom: 1.5rem; font-size: 1.1rem; }
+.session-avg strong { color: var(--accent2); }
+.qa-detail-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1rem; position: relative; }
+.qa-number { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.5rem; font-weight: 600; }
+.qa-question { font-weight: 600; margin-bottom: 0.75rem; font-size: 1.05rem; }
+.qa-your-answer { color: var(--muted); margin-bottom: 0.75rem; }
+.qa-ai-feedback { color: var(--text); margin-bottom: 0.5rem; }
+.qa-score-badge { position: absolute; top: 1rem; right: 1rem; padding: 0.3rem 0.7rem; border-radius: 6px; font-weight: 700; }
+.qa-score-badge.good { background: rgba(16,185,129,0.15); color: var(--success); }
+.qa-score-badge.ok   { background: rgba(245,158,11,0.15); color: var(--warn); }
+.qa-score-badge.low  { background: rgba(239,68,68,0.15); color: var(--danger); }
+.btn-back { background: none; border: none; color: var(--accent2); cursor: pointer; font-size: 1rem; margin-bottom: 1rem; padding: 0; }

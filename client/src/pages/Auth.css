@@ -1,0 +1,8 @@
+.auth-container { display: flex; justify-content: center; align-items: center; min-height: 80vh; }
+.auth-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 2.5rem; width: 100%; max-width: 420px;
+}
+.auth-card h2 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+.auth-subtitle { color: var(--muted); margin-bottom: 2rem; }
+.auth-link { text-align: center; margin-top: 1.5rem; color: var(--muted); }
